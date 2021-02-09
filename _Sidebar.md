@@ -6,7 +6,6 @@
 * [Swamp](https://github.com/Lemonszz/Biome-Makeover/wiki/Swamp)
 
 ## Content
-
 # Flora
 * [Trees](https://github.com/Lemonszz/Biome-Makeover/wiki/Trees)  
 * [Glowshrooms](https://github.com/Lemonszz/Biome-Makeover/wiki/Glowshrooms)  
