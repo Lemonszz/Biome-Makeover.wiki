@@ -7,29 +7,29 @@
 ### Improved Caves  
 Mushroom Field caves are bigger, layered with mycelium and populated fungus.
 
-### Glowshrooms  
+### [Glowshrooms](https://github.com/Lemonszz/Biome-Makeover/wiki/Glowshrooms)
 3 varieties of glowshroom can be found in the mushroom fields, purple, green and orange.
 
-### Tall Mushrooms 
+### [Tall Mushrooms](https://github.com/Lemonszz/Biome-Makeover/wiki/Tall-Mushrooms)
 Two-tall red and brown mushroom generate throughout the biome.
 
-### Sprouts and Roots  
+### [Sprouts and Roots](https://github.com/Lemonszz/Biome-Makeover/wiki/Sprouts-and-Roots)
 Mycelium Sprouts and Roots can be found atop mycelium.
 
-### Blighted Balsa  
+### [Blighted Balsa](https://github.com/Lemonszz/Biome-Makeover/wiki/Trees)
 Blighted Balsa trees generate on the surface of mushroom fields.  
 
 ### Brown Mooshrooms  
 Brown Mooshrooms will now spawn naturally like red mooshrooms.
 
-### Glowfish  
+### [Glowfish](https://github.com/Lemonszz/Biome-Makeover/wiki/Glowfish)
 Glowfish are found in the shores of the biome.  
 
-### Blightbat  
+### [Blightbat](https://github.com/Lemonszz/Biome-Makeover/wiki/Blightbat)
 Blightbats illuminate the caves.
 
-### Mushroom Traders  
+### [Mushroom Trader](https://github.com/Lemonszz/Biome-Makeover/wiki/Mushroom-Trader)
 Driven insane by prolonged exposure to the fungus, these villagers will trade you a variety of mushroom themed good.
 
-### Building Blocks  
-Each huge mushroom's block can be crafted into bricks. Mushroom roots can be aded to stone brick or cobblestone to create blighted stone brick.
+### [Building Blocks](https://github.com/Lemonszz/Biome-Makeover/wiki/Building-Blocks)
+Each huge mushroom's block can be crafted into bricks. Mushroom roots can be combined with stone brick or cobblestone to create blighted stone brick.
