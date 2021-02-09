@@ -1,5 +1,17 @@
-# Mushroom Fields
+# Information
+**Initial Release Version:** 1.0.0  
+**Trailer:** https://youtu.be/6gi_nyZwFAE  
 
-### Information
-**Initial Release Version:** 1.0.0
-**Trailer:** https://youtu.be/6gi_nyZwFAE
+# Content
+
+### Improved Caves  
+Mushroom Field caves are bigger, layered with mycelium and populated fungus.
+![](https://i.imgur.com/aSGEZkY.png)
+
+### Glowshrooms  
+3 varieties of glowshroom can be found in the mushroom fields, purple, green and orange.
+
+### Tall Mushrooms 
+Two-tall red and brown mushroom generate throughout the biome.
+
+### Sprouts and Roots  
