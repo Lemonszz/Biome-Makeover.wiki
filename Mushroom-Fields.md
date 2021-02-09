@@ -6,8 +6,7 @@
 
 ### Improved Caves  
 Mushroom Field caves are bigger, layered with mycelium and populated fungus.
-![](https://i.imgur.com/aSGEZkY.png)  
- <img src="https://i.imgur.com/aSGEZkY.png" width="400" height="790">
+<img src="https://i.imgur.com/aSGEZkY.png" width="50%" height="50%">
 
 ### Glowshrooms  
 3 varieties of glowshroom can be found in the mushroom fields, purple, green and orange.
