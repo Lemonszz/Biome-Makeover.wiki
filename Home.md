@@ -1,1 +1,1 @@
-https://github.com/Lemonszz/Biome-Makeover
+https://biomemakeover.github.io/
